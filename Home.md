@@ -1,1 +1,8 @@
-Welcome to the toolbox-smalltalk wiki!
+
+1. Laravel6.x(LTS)のインストール (gitHubにあげるまで）
+2. 認証機能の実装（ログイン）
+3. マイグレーション・シード作成　（factory）
+4. モデルの設定（eloquentの利用）
+5. ルーティング（名前付きでね）
+6. コーディング レイアウトはBootstrap（カードをどう作る？,policyを使ってみたい）
+7. テスト
